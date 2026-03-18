@@ -1,0 +1,252 @@
+/* ===== RESET & BASE ===== */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Courier New', Courier, monospace;
+  background: #e8e8e8;
+  color: #222;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.page {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 40px 45px;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.18);
+}
+
+/* ===== HEADER ===== */
+.header {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  margin-bottom: 18px;
+}
+
+.header-photo img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #555;
+  display: block;
+}
+
+.header-photo .placeholder-photo {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid #555;
+  background: #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  color: #666;
+  text-align: center;
+}
+
+.header-info h1 {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.header-info .title {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #555;
+  margin-top: 4px;
+  text-transform: uppercase;
+}
+
+.header-info .location {
+  font-size: 11px;
+  color: #888;
+  margin-top: 2px;
+}
+
+/* ===== DIVIDER ===== */
+.divider {
+  border: none;
+  border-top: 1px solid #333;
+  margin: 14px 0 20px;
+}
+
+/* ===== TWO COLUMNS ===== */
+.two-col {
+  display: grid;
+  grid-template-columns: 230px 1fr;
+  gap: 30px;
+}
+
+/* ===== SECTIONS ===== */
+section {
+  margin-bottom: 22px;
+}
+
+h2 {
+  font-size: 11px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  font-weight: 700;
+  border-bottom: 1px solid #bbb;
+  padding-bottom: 3px;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+h3 {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+
+h4 {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 1px;
+  margin-top: 12px;
+}
+
+p { margin-bottom: 7px; }
+
+/* ===== CONTACT LIST ===== */
+.contact-list {
+  list-style: none;
+  font-size: 11px;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  margin-bottom: 5px;
+  word-break: break-all;
+}
+
+.contact-list .icon {
+  min-width: 14px;
+  text-align: center;
+  color: #555;
+}
+
+/* ===== PLAIN LIST ===== */
+.list-plain {
+  list-style: none;
+  font-size: 11.5px;
+}
+
+.list-plain li {
+  padding-left: 10px;
+  margin-bottom: 4px;
+  position: relative;
+}
+
+.list-plain li::before {
+  content: '›';
+  position: absolute;
+  left: 0;
+  color: #666;
+}
+
+.list-plain.small {
+  font-size: 10.5px;
+}
+
+.cert-divider {
+  border: none;
+  border-top: 1px dashed #ccc;
+  margin: 6px 0;
+}
+
+/* ===== TWO-COL LIST (competencies) ===== */
+.two-col-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px 16px;
+  font-size: 11.5px;
+}
+
+.two-col-list li {
+  padding-left: 10px;
+  position: relative;
+}
+
+.two-col-list li::before {
+  content: '›';
+  position: absolute;
+  left: 0;
+  color: #666;
+}
+
+/* ===== EMPLOYER / ROLE ===== */
+.employer {
+  margin-bottom: 10px;
+}
+
+.employer-location {
+  font-size: 10.5px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.role {
+  margin-bottom: 10px;
+}
+
+.role-period {
+  font-size: 10.5px;
+  color: #777;
+  font-style: italic;
+  margin-bottom: 4px;
+}
+
+.col-right ul {
+  list-style: disc;
+  padding-left: 18px;
+  font-size: 11.5px;
+}
+
+.col-right ul li {
+  margin-bottom: 3px;
+}
+
+/* ===== END OF DOC ===== */
+.end-of-doc {
+  text-align: center;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #999;
+  margin-top: 24px;
+  border-top: 1px solid #ddd;
+  padding-top: 10px;
+}
+
+/* ===== LEFT COLUMN EXTRAS ===== */
+.col-left p {
+  font-size: 11px;
+  margin-bottom: 6px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 680px) {
+  .page { padding: 20px 16px; }
+  .two-col { grid-template-columns: 1fr; }
+  .two-col-list { grid-template-columns: 1fr; }
+  .header { flex-direction: column; text-align: center; }
+}
+
+@media print {
+  body { background: white; }
+  .page { box-shadow: none; margin: 0; padding: 20px; }
+}
